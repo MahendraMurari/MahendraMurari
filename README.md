@@ -1,4 +1,4 @@
-# Hi, I'm Mahendra Srinivas Murari
+# Hi, I'm Mahendra Srinivas
 
 I'm an AI and Data Engineer building GenAI systems, RAG applications, agentic workflows, backend AI services, automation pipelines, and trusted data platforms.
 
