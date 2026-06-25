@@ -2,17 +2,15 @@
 
 I'm an AI and Data Engineer building GenAI systems, RAG applications, agentic workflows, backend AI services, automation pipelines, and trusted data platforms.
 
-My work focuses on turning LLMs, enterprise data, documents, APIs, and workflow logic into practical systems that improve search, decision support, automation, and operational efficiency.
+I work on practical AI systems that connect LLMs, documents, APIs, workflow logic, and enterprise data to improve search, decision support, automation, and operational efficiency.
 
-## Core Areas
+## Core Strengths
 
-GenAI systems with retrieval, grounded answers, structured outputs, and evaluation
+GenAI and RAG systems for document intelligence, internal knowledge search, grounded answers, and structured outputs
 
-RAG applications for document intelligence, internal knowledge search, and policy lookup
+Agentic AI workflows with controlled tool calls, API integration, validation, and human in the loop review
 
-Agentic workflows with controlled tool calls, API integration, validation, and human review
-
-Backend AI services using Python, FastAPI, REST APIs, Docker, CI/CD, and monitoring
+Backend AI services using Python, FastAPI, REST APIs, Docker, CI/CD, logging, and monitoring
 
 AI automation pipelines for role matching, document generation, workflow orchestration, and review operations
 
@@ -24,17 +22,17 @@ Machine learning systems for classification, prediction, fine tuning, computer v
 
 ### AI Job Search Automation
 
-Built an AI automation pipeline that handles job discovery, duplicate detection, resume to job matching, tailored resume generation, processed role tracking, document storage, and daily review orchestration.
+Built an AI automation pipeline for job discovery, resume to role matching, duplicate tracking, tailored resume generation, processed role management, and human in the loop review.
 
-The system reduces repetitive manual work while keeping the final review and application decision human controlled.
+The system reduces repetitive manual effort while keeping final decisions review controlled.
 
 Tech: n8n, LLMs, Supabase, PostgreSQL, Docker, JavaScript, workflow automation
 
 ### GenAI RAG Document Assistant
 
-Built a RAG based document assistant that processes unstructured documents, creates semantic chunks, generates embeddings, stores vectors, retrieves relevant context, and produces grounded answers using LLMs.
+Built a RAG based document assistant that processes unstructured documents, creates semantic chunks, generates embeddings, retrieves relevant context, and produces grounded answers using LLMs.
 
-The project focuses on document intelligence, semantic retrieval, prompt construction, context grounding, and reliable question answering over private knowledge sources.
+The project covers document intelligence, semantic retrieval, prompt construction, context grounding, and reliable question answering over private knowledge sources.
 
 Tech: Python, LangChain, LlamaIndex, ChromaDB, FAISS, Hugging Face, Phi 3, Llama 3
 
