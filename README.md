@@ -1,8 +1,6 @@
 # Hi, I'm Mahendra Srinivas
 
-I'm an AI and Data Engineer building GenAI systems, RAG applications, agentic workflows, backend AI services, automation pipelines, and trusted data platforms.
-
-I work on practical AI systems that connect LLMs, documents, APIs, workflow logic, and enterprise data to improve search, decision support, automation, and operational efficiency.
+I build practical AI systems that connect LLMs, documents, APIs, workflow logic, and enterprise data to improve search, decision support, automation, and operational efficiency.
 
 ## Core Strengths
 
